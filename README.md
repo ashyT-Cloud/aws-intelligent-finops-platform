@@ -1,5 +1,7 @@
 # AWS Intelligent FinOps Platform
 
+[![FinOps CI Pipeline](https://github.com/ashyT-Cloud/aws-intelligent-finops-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/ashyT-Cloud/aws-intelligent-finops-platform/actions/workflows/ci.yml)
+
 ![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
@@ -598,6 +600,22 @@ Actual infrastructure findings and estimated cloud cost-saving opportunities.
 
 ---
 
+### 14. GitHub Actions CI Pipeline
+
+Successful remote application testing and Terraform infrastructure validation.
+
+| CI Metric | Result |
+|---|---|
+| Pipeline Status | Success |
+| Python Application Tests | 11 seconds |
+| Terraform Validation | 15 seconds |
+| Total Workflow Duration | 20 seconds |
+| Successful Jobs | 2/2 |
+
+![GitHub Actions CI Pipeline](docs/screenshots/14-github-actions-ci.png)
+
+---
+
 ## Security Architecture
 
 Security controls were incorporated throughout the platform.
@@ -1019,7 +1037,7 @@ The workflow is defined in:
 
 The pipeline does not execute Terraform apply or automatically modify AWS infrastructure.
 
-Local validation has been completed. Remote GitHub Actions execution must be verified after repository publication.
+Local and remote GitHub Actions validation completed successfully. Both Python Application Tests and Terraform Infrastructure Validation passed in a total workflow duration of 20 seconds.
 
 ---
 
@@ -1340,7 +1358,7 @@ Areas of Focus:
 | EventBridge Automation | Successfully Validated |
 | CloudWatch Observability | Verified |
 | Automated Application Tests | 11 Passed |
-| GitHub Actions CI | Configured |
+| GitHub Actions CI | Successfully Validated |
 | Infrastructure Drift | Zero at Final Validation |
 | Documentation | Completed |
 | Production Enhancements | Planned |
