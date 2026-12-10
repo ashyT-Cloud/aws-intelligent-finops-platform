@@ -1172,6 +1172,25 @@ Existing EC2 instances, EBS volumes, and other audited resources are not managed
 
 ---
 
+## Final Infrastructure Decommissioning
+
+Following successful implementation, live AWS validation,
+and remote CI verification, the project infrastructure
+was decommissioned using Terraform.
+
+- All 13 project-managed AWS resources destroyed.
+- All 17 audit reports backed up locally.
+- Existing audited EC2 and EBS resources excluded from destruction.
+- Source code, documentation and CI workflow preserved.
+- Final Terraform state verified empty.
+
+This demonstrates complete cloud infrastructure lifecycle
+management and cost-conscious engineering.
+
+![Terraform Cleanup](docs/screenshots/15-terraform-cleanup.png)
+
+---
+
 ## Current Limitations
 
 - The resource auditor currently operates within a configured AWS region.
