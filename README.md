@@ -1,5 +1,9 @@
 # AWS Intelligent FinOps Platform
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/ashyT-Cloud/aws-intelligent-finops-platform?style=for-the-badge)](https://github.com/ashyT-Cloud/aws-intelligent-finops-platform/releases)
+![Status](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)
+
 [![FinOps CI Pipeline](https://github.com/ashyT-Cloud/aws-intelligent-finops-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/ashyT-Cloud/aws-intelligent-finops-platform/actions/workflows/ci.yml)
 
 ![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
@@ -1402,3 +1406,12 @@ AWS service usage may incur charges. Review all infrastructure plans, service pr
 
 **Discover. Analyze. Optimize. Automate.**
 
+
+
+---
+
+## License
+
+This project is licensed under the MIT License.
+
+See the [LICENSE](LICENSE) file for details.
