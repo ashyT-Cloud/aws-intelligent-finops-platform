@@ -1,0 +1,40 @@
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.example.tfvars
+*.tfplan
+crash.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+# Credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+# Generated reports
+reports/*.json
+reports/*.csv
+reports/*.html
+# Build artifacts
+*.zip
+build/
+dist/
+# IDE
+.vscode/
+.idea/
+# Local environments
+# Terraform sensitive files
+.terraform/
+*.tfvars.json
+crash.*.log
+# Generated artifacts
+# Local credentials
