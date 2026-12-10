@@ -38,3 +38,10 @@ dist/
 crash.*.log
 # Generated artifacts
 # Local credentials
+# Terraform temporary and backup files
+*.tfplan~
+*.tfstate*
+*.tfvars~
+*~
+# Private FinOps audit reports
+/reports/
